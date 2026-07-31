@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AIFT Playbook | Claire Liu</title>
+<meta name="description" content="Turning six field interviews and a fragmented internal playbook into a working, self-service AI transformation tool.">
+<link rel="canonical" href="https://claireliu.me/aift-playbook/">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="nav-row">
+    <a class="wordmark" href="/">Claire Liu</a>
+    <nav class="tags" aria-label="Primary">
+      <a class="tag" href="/">Home</a>
+      <a class="tag" href="/about-me/">About Me</a>
+      <a class="tag" href="/work/" aria-current="page">Work</a>
+      <a class="tag" href="/projects/">Passion Projects</a>
+      <a class="tag" href="/art/">Art</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<div class="wrap">
+  <section style="padding-top:56px;">
+    <span class="eyebrow">Work &middot; Product &amp; Experience Design</span>
+    <h1>Turning tacit know-how into a working system, not a slide deck</h1>
+    <p class="lede">Six field interviews, a fragmented internal playbook, and one question: what does an AI transformation actually require, step by step? This is the process behind the AIFT Playbook &mdash; from raw conversations to a shipped, self-service tool.</p>
+
+    <div class="transform">
+      <div class="transform-side messy">
+        <span class="transform-label">Raw field interview</span>
+        <p>"&hellip;you send it back, they resend it, three weeks later somebody notices the checklist was never actually standardized, and honestly, nobody agreed on what 'done' meant until the steering committee asked&hellip;"</p>
+      </div>
+      <div class="transform-arrow">&rarr;</div>
+      <div class="transform-side clean">
+        <span class="transform-label">Operating framework</span>
+        <ol>
+          <li>Tech &amp; Data Assessment</li>
+          <li>Business Process Mapping</li>
+          <li>Workflow Analysis</li>
+          <li>Solution Design</li>
+          <li>Experimentation</li>
+          <li>Scale &amp; Adopt</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="meta-row">
+      <div class="meta-item"><div class="label">Role</div><div class="val">Product &amp; Experience Design, MBA Intern</div></div>
+      <div class="meta-item"><div class="label">Timeline</div><div class="val">Summer <span class="fill-in">[year]</span></div></div>
+      <div class="meta-item"><div class="label">Team</div><div class="val">2 designers, cross-functional review</div></div>
+      <div class="meta-item"><div class="label">Stack</div><div class="val">Vanilla JS, IBM Carbon, Claude</div></div>
+    </div>
+  </section>
+
+  <section>
+    <span class="eyebrow">The problem</span>
+    <h2>Everyone knew AI transformation was the priority. Nobody had a way to actually run one.</h2>
+    <p class="lede">IBM's existing AI transformation playbook was a strategy document: it explained the phases of a transformation, why it mattered, what the vision was. What it didn't do was tell a domain leader &mdash; a VP of Enrollment, a Director of Finance Operations &mdash; what to actually do on Monday morning.</p>
+    <p>The real knowledge existed. How to staff a steering committee so it doesn't become status theater. How to scope an MVP a developer can actually build from, instead of a vision statement. How to define a metric that survives a finance review. That knowledge lived in maybe half a dozen people's heads &mdash; the ones who'd already run a transformation and learned the hard way what breaks.</p>
+    <p>Our job was to get it out of their heads and into something anyone could pick up cold.</p>
+  </section>
+
+  <section>
+    <span class="eyebrow">Process</span>
+    <h2>From six conversations to one repeatable method</h2>
+    <div class="steps">
+      <div class="step">
+        <span class="step-n">01 &middot; Research</span>
+        <h3>Interviewing the people who'd actually done it</h3>
+        <p>Not a survey. Structured, hour-long conversations with practitioners across functions &mdash; a Source-to-Pay transformation lead, a Marketing operations lead, a transformation principal who'd advised a dozen domains, a data scientist who'd built the models underneath. The brief to myself: extract the specific moment things went right or wrong, not the polished retrospective version.</p>
+        <p style="margin-top:1em;"><em>"Red on a chart is good. It means you're measuring something real."</em> &mdash; on steering committee culture</p>
+        <p><em>Block the first steering meeting on the sponsor's own calendar before kickoff &mdash; that's the actual test.</em> &mdash; on sponsor commitment, not enthusiasm</p>
+        <p><em>Asked for a template, got a 40-page tech-stack document instead. The gap between "vision" and "buildable" was the whole problem.</em> &mdash; on requirements that don't build</p>
+      </div>
+      <div class="step">
+        <span class="step-n">02 &middot; Synthesis</span>
+        <h3>Finding the shape underneath four different domains</h3>
+        <p>Finance, Marketing, HR-adjacent, Operations &mdash; every domain described its transformation differently on the surface. Underneath, the same six-stage arc kept showing up: assess readiness, map the process, analyze the workflow, design the solution, run the sprint, scale the win. The design decision was to stop writing domain-specific guides and instead build one repeatable schema &mdash; Key Takeaway, Who to Involve, What to Do, Pain Points, Artifacts, Case Study &mdash; so any domain's knowledge could be captured the same way and a reader moving between chapters never had to re-learn the structure.</p>
+        <p class="pullquote">This is the difference between "wrote a document" and "designed an operating model." The schema is the product; the content fills it in.</p>
+      </div>
+      <div class="step">
+        <span class="step-n">03 &middot; Build</span>
+        <h3>Shipping a working tool, not a deck</h3>
+        <p>Built as a real single-page site &mdash; vanilla JS, IBM's Carbon Design System &mdash; not a PDF or a slide deck someone opens once. Interactive SVG diagrams instead of static screenshots: a build-vs-buy decision framework you can actually click through, a RACI matrix that renders as a real table, a steering-committee charter someone could screenshot and use in their next meeting. Worked directly with Claude as a build partner &mdash; iterating on layout, fixing real rendering bugs, converting reference diagrams to print-ready PDFs teams could download and use standalone.</p>
+        <div class="card-list" style="margin-top:1.4em;">
+          <div class="card" style="grid-template-columns:1fr;">
+            <div><span class="num">01</span><h3>Interactive frameworks</h3><p>Build-vs-buy, RACI, prioritization matrix &mdash; rendered as real, usable tools, not screenshots of tools.</p></div>
+          </div>
+          <div class="card" style="grid-template-columns:1fr;">
+            <div><span class="num">02</span><h3>A full worked example</h3><p>A six-step case study walking one (composite, anonymized) transformation start to finish, so the method could be seen working, not just read about.</p></div>
+          </div>
+          <div class="card" style="grid-template-columns:1fr;">
+            <div><span class="num">03</span><h3>Downloadable artifact library</h3><p>11 print-ready reference PDFs &mdash; RAID logs, steering charters, defect trackers &mdash; generated straight from the same source content.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-n">04 &middot; Governance</span>
+        <h3>Getting it right, not just done</h3>
+        <p>Ran structured review cycles across governance, security, finance, and product stakeholders &mdash; each reading the site through a different lens, each finding different real gaps. Built a tracking system (not a shared doc that goes stale) so every piece of feedback had an owner and a status, and so a claim of "addressed" could be checked against the actual change instead of taken on faith.</p>
+        <p class="pullquote">"I think this is really good &mdash; you have the meat of it. The stuff I gave was just suggestions." &mdash; Transformation principal, external review</p>
+      </div>
+      <div class="step">
+        <span class="step-n">05 &middot; Iteration</span>
+        <h3>Editing against real feedback, not assumptions</h3>
+        <p>Every round of review turned up something the first draft got wrong: a navigation pattern reviewers physically couldn't find, terminology that didn't exist outside the doc, a step's real name that didn't match its label everywhere else on the site. None of this was hypothetical usability testing &mdash; it was six named people with real jobs actually trying to use the thing and telling us exactly where it broke.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="eyebrow">Judgment calls</span>
+    <h2>The decisions that actually mattered</h2>
+    <p class="lede">Anyone can list features shipped. The harder, more interesting part of this project was the calls made when the easy answer and the right answer weren't the same thing.</p>
+
+    <div class="tension">
+      <h4>Precision over persuasion</h4>
+      <p>Early feedback praised a section that was, on closer inspection, built on a slightly wrong fact &mdash; a real case-study result attributed to the wrong team. It read well. It just wasn't accurate.</p>
+      <p class="resolved">Fixed it before it went further, even though nobody had caught it yet. A playbook that sounds confident and is sometimes wrong is worse than one that says "unconfirmed" and means it.</p>
+    </div>
+    <div class="tension">
+      <h4>Concrete over aspirational</h4>
+      <p>The instinct in early drafts was to explain why each practice mattered &mdash; the philosophy behind good change management, the theory of steering-committee design. It read like a textbook.</p>
+      <p class="resolved">Cut the philosophy. Rebuilt around what a real team actually did, in order, with real numbers attached. "Here's the how" beats "here's the why" for a tool people are using under deadline pressure.</p>
+    </div>
+    <div class="tension">
+      <h4>Real grounding without overclaiming</h4>
+      <p>The worked example needed to feel real, not generic &mdash; so it's grounded in a real, public case (a university's actual AI-partnership results). But naming the real institution and its real vendor would have implied a client relationship that didn't exist.</p>
+      <p class="resolved">Anonymized the institution, kept the real public numbers as the backbone, and said so explicitly in the text. Credible without misrepresenting anything.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="confidential-note" style="border-style:solid;">
+      <span class="eyebrow" style="margin-bottom:.5em;">Outcome &mdash; fill in before publishing</span>
+      <p style="margin:0 0 .8em; color:var(--ink); font-family:'Source Sans 3', sans-serif; font-size:.95rem;">This is the one section only you can write. I know the process in detail because I ran it &mdash; I don't have visibility into what happened after: launch status, adoption numbers, leadership reaction, whether it scaled beyond the pilot domains. Drop in <span class="fill-in">real, specific</span> numbers here &mdash; a smaller true number beats a bigger vague one every time a hiring manager asks a follow-up question.</p>
+      <p style="margin:0; color:var(--moss); font-family:'Source Sans 3', sans-serif; font-size:.9rem;"><span class="fill-in">e.g. "Adopted across X domains within Y months" / "Cited by leadership as the reference model for&hellip;" / "Currently in final review, expected launch&hellip;"</span></p>
+    </div>
+  </section>
+
+  <p style="margin-top:1em;"><a class="tag" href="/work/">&larr; Back to Work</a></p>
+</div>
+
+</main>
+<footer class="site">&copy; 2026 Claire Liu</footer>
+</body>
+</html>
