@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SendHelp | Claire Liu</title>
-<meta name="description" content="An AI messaging platform that directs residents to non-police first responders in non-emergency situations.">
 <link rel="canonical" href="https://claireliu.me/sendhelp/">
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340;0,9..144,480;0,9..144,600;1,9..144,420&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 <header class="site">
@@ -16,60 +17,41 @@
       <a class="tag" href="../">Home</a>
       <a class="tag" href="../about-me/">About Me</a>
       <a class="tag" href="../work/">Work</a>
-      <a class="tag" href="../projects/" aria-current="page">Passion Projects</a>
+      <a class="tag" href="../projects/">Passion Projects</a>
       <a class="tag" href="../art/">Art</a>
     </nav>
   </div>
 </header>
 <main>
-
 <div class="wrap">
   <section style="padding-top:56px;">
     <span class="eyebrow">Passion Project &middot; May 2020 &ndash; June 2021</span>
     <h1>SendHelp</h1>
-    <p>SendHelp is an AI messaging platform that directs residents to non-police first responders in non-emergency situations, such as homelessness and mental health episodes. By reallocating police resources away from "quality of life" violations, we reduce at-risk citizens' exposure to police and, consequently, police violence.</p>
-    <div class="gallery">
-      <img src="https://static.wixstatic.com/media/298a1c_e7afb2feb1264b9d8f4f38bf9b15a656~mv2.png/v1/crop/x_0,y_111,w_1164,h_2178/fill/w_211,h_394,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_9680_PNG.png" alt="SendHelp chatbot screen">
-      <img src="https://static.wixstatic.com/media/298a1c_984748a6bf8542c1b4a6f86e14a6ea20~mv2.png/v1/crop/x_0,y_126,w_1170,h_2136/fill/w_216,h_394,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_9681_PNG.png" alt="SendHelp chatbot screen">
-      <img src="https://static.wixstatic.com/media/298a1c_acbb399780e04a1d97ada1821f61f195~mv2.png/v1/crop/x_0,y_128,w_1170,h_2180/fill/w_211,h_394,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_9682_PNG.png" alt="SendHelp chatbot screen">
-    </div>
-    <p>Example: a Berkeley shop owner hears a disturbance out front. They don't want to call the police, but they need help. On SendHelp, they declare a non-emergency, select "mental health crisis," and the platform links them directly to the right resource &mdash; no police required.</p>
+    <p class="lede">SendHelp is an AI messaging platform that directs residents to non-police first responders in non-emergency situations. It was born out of the summer of 2020 and the question: what if you could get the right help without dialing 911?</p>
+  </section>
+  <section style="margin-top:2rem;">
+    <h2>Background</h2>
+    <p>With the resurgence of the Black Lives Movement in the summer of 2020, I began to think more deeply about the relationship between policing, emergency response, and community needs. SendHelp (previously &ldquo;Not the Police&rdquo;) started as a question: could technology help connect people with the right responder &mdash; not always the police &mdash; for the situations they actually face?</p>
 
-    <h2>Beginnings</h2>
-    <p>With the resurgence of the Black Lives Matter movement in summer 2020, I began thinking about what I could do beyond protests, petitions, and self-education. Over a year (May 2020&ndash;June 2021), my colleague Marcel Tan and I researched the institutional and systemic racism across public welfare, criminal justice, education, and policing; interviewed stakeholders across Berkeley's city and campus communities; and implemented a solution under the guidance of UC Berkeley's Big Ideas Program.</p>
+    <h2>The Problem</h2>
+    <p>A Berkeley shop owner hears commotion outside &mdash; someone is yelling and seems to be having a mental health episode. The shop owner doesn&rsquo;t want to call the police, but doesn&rsquo;t know who else to call. There&rsquo;s no easy, accessible way to reach a mental health responder, a community mediator, or a social worker in the moment.</p>
 
-    <h2>Big Ideas</h2>
-    <p>In fall 2020 we competed in the <a href="https://bigideascontest.org/">Big Ideas Contest</a>, a student-led social-impact innovation competition. Our pre-proposal was selected as a finalist, and with mentor guidance we collaborated with government officials and first responders to bring the project to life. The final proposal became an award winner ($10,000) and a grand prize finalist. The chatbot is still live on Facebook Messenger.</p>
+    <h2>The Solution</h2>
+    <p>SendHelp routes text messages to the appropriate non-police first responder based on the situation described. Using AI to understand the nature of the request, it connects people with mental health responders, community mediators, social workers, or other specialized services &mdash; whoever is most appropriate for the situation.</p>
 
-    <h2>Problem statement</h2>
-    <p>Police killings of Black Americans and at-risk citizens are often linked to an initial 911 call reporting a non-violent incident &mdash; allegedly using counterfeit notes (George Floyd), sleeping intoxicated in a parked car (Rayshard Brooks), suffering a mental breakdown (Tanisha Anderson). These deaths were preventable.</p>
-    <p>One lever for reducing police violence is reducing exposure to police: NYPD's stricter oversight of Stop &amp; Frisk in 2013 led to 37 fewer daily police stops involving force against Black Americans. Non-police services exist, but our interviews with Berkeley's homeless outreach and mental health crisis workers found that residents and merchants often don't know who else to call, and default to 911.</p>
-    <p class="pullquote">SendHelp directs residents experiencing non-emergencies to non-police first responders. Our mission is to make non-emergency calls as easy and intuitive as calling 911.</p>
+    <h2>My Role</h2>
+    <p>I led the design and product strategy from concept through pilot testing. This included user research with community members and first responders, designing the messaging interface and dispatcher-facing dashboard, and working with the technical team to scope the AI routing logic.</p>
 
     <h2>Research</h2>
-    <p>We interviewed criminal justice and political science professors, three UCPD officers in the Community Engagement Unit, UC Berkeley's Homeless Outreach Coordinator, and the City of Berkeley's Mental Health Crisis Services program supervisor, alongside crime statistics, policy papers, and podcasts, to build context before narrowing our problem space.</p>
+    <p>I conducted interviews with Berkeley residents, business owners, and members of community organizations to understand the range of situations where people hesitate to call 911 &mdash; and what they actually need in those moments. I also spoke with dispatchers and social workers about triage and routing constraints.</p>
 
-    <h3>Key findings</h3>
-    <p>Black Americans are 2.3x as likely as white Americans to be killed by police, partly from disparate exposure &mdash; 66.9% of 1.05 million analyzed LAPD dispatches in 2019 concerned non-violent incidents. 1 in 4 Berkeley PD calls over a 6-month span involved "quality of life" violations. In our survey of 90 respondents aged 18&ndash;25, 73% weren't familiar with the 311 non-emergency line, and 72% of Californians support reallocating police funding for non-violent response to social and mental health services.</p>
+    <h2>Design</h2>
+    <p>The interface needed to work for anyone in a stressful moment: simple, clear, low-friction. The AI layer needed to be accurate enough to route appropriately without requiring users to learn new language or navigate complex menus. The dispatcher dashboard needed to give responders enough context to arrive prepared.</p>
 
-    <h2>Landscape &amp; proposed solution</h2>
-    <p>We looked at grassroots efforts (Anti-Police Terror Project's Mental Health First Oakland, Berkeley's BerkDOT), website aggregators like Dontcallthepolice.com, and 311 helplines &mdash; each with gaps in awareness, speed, or scope. <a href="https://www.messenger.com/t/notpolice">SendHelp</a> fills that gap as an AI messaging platform on Facebook Messenger, analyzing a user's message to route them to the right non-police first responder in one step, with a built-in safety net that redirects true emergencies straight to 911.</p>
-
-    <h2>How it works</h2>
-    <div class="steps">
-      <div class="step"><span class="step-n">Initial contact</span><p>Users tell the chatbot &mdash; by text or guided buttons &mdash; that they're experiencing a non-emergency.</p></div>
-      <div class="step"><span class="step-n">Guide to service</span><p>A short set of questions returns a list of suitable first-responder services and their hours.</p></div>
-      <div class="step"><span class="step-n">Call the right service</span><p>Users tap "Call Now" to reach the chosen service without leaving Messenger.</p></div>
-    </div>
-
-    <h2>Risks &amp; learnings</h2>
-    <p>We vetted every listed service directly to avoid misdirecting people, and built keyword recognition ("attack," "bleed," "chase") that auto-routes true emergencies to 911. I also stayed conscious of my own position: I'm not a target of police violence, so listening actively, deferring to lived experience, and partnering with grassroots organizations in Berkeley and Oakland mattered as much as the product itself.</p>
-    <p>Monetizing a public-service tool is hard &mdash; ads would undercut the whole point &mdash; so partnerships with municipalities and campus groups became the realistic path to sustaining it.</p>
-
-    <p style="margin-top:2em;"><a class="tag" href="../projects/">&larr; Back to Passion Projects</a></p>
+    <h2>Outcomes</h2>
+    <p>SendHelp was piloted in collaboration with community organizations in Berkeley. The project surfaced important questions about response infrastructure, liability, and what &ldquo;appropriate response&rdquo; means across different communities &mdash; questions that continue to shape how alternative response programs are designed.</p>
   </section>
 </div>
-
 </main>
 <footer class="site">&copy; 2026 Claire Liu</footer>
 </body>

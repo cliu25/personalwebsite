@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Berkeley Farmers' Market | Claire Liu</title>
-<meta name="description" content="An Industrial Engineering capstone project redesigning market layout and paperwork systems for the Berkeley Farmers' Market.">
 <link rel="canonical" href="https://claireliu.me/bfm/">
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340;0,9..144,480;0,9..144,600;1,9..144,420&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 <header class="site">
@@ -16,57 +17,52 @@
       <a class="tag" href="../">Home</a>
       <a class="tag" href="../about-me/">About Me</a>
       <a class="tag" href="../work/">Work</a>
-      <a class="tag" href="../projects/" aria-current="page">Passion Projects</a>
+      <a class="tag" href="../projects/">Passion Projects</a>
       <a class="tag" href="../art/">Art</a>
     </nav>
   </div>
 </header>
 <main>
-
 <div class="wrap">
   <section style="padding-top:56px;">
     <span class="eyebrow">Passion Project &middot; Spring 2021</span>
-    <h1>Berkeley Farmers' Market</h1>
-    <p>In spring 2021, my team set out to apply what we'd learned over four years of Industrial Engineering studies to support a local organization's operations &mdash; the Berkeley Farmers' Market, part of the <a href="https://ecologycenter.org/">Ecology Center</a>.</p>
+    <h1>Berkeley Farmers&rsquo; Market</h1>
+    <p class="lede">In Spring 2021, my team sought to apply the skills we&rsquo;d learned over four years in our Industrial Engineering and Operations Research program to a real-world service design challenge at the Downtown Berkeley Farmers&rsquo; Market.</p>
+  </section>
+  <section style="margin-top:2rem;">
+    <h2>Context</h2>
+    <p>The Downtown Berkeley Farmers&rsquo; Market is a popular outdoor market for Berkeley residents and neighbors. Like many public markets, it faces challenges balancing vendor needs, customer experience, and operational constraints &mdash; especially navigating recovery from COVID-19 closures and changes to foot traffic and vendor participation.</p>
 
-    <h2>Background</h2>
-    <p>The Downtown Berkeley Farmers' Market is a popular outdoor market, but the pandemic and limited staffing created new and longstanding challenges. A rearranged, socially-distanced layout caused congestion and pushed some vendors to a separate street, while staff manually tracked every vendor's certifications by hand. Our team analyzed foot traffic and flow to help redesign the market, and streamlined the paperwork system with a new database tool.</p>
+    <h2>Our Approach</h2>
+    <p>We used a combination of observational research, customer interviews, and vendor interviews to map the current experience from multiple perspectives. Rather than starting from solutions, we spent time understanding the distinct needs of different user groups: regular shoppers, first-time visitors, local vendors, and market staff.</p>
 
-    <h2>Problem statements</h2>
-    <h3>Market layout</h3>
-    <p>The market needed to balance social-distancing guidelines against traffic flow and stall placement &mdash; and, beyond COVID, wanted to optimize space to welcome more vendors.</p>
-    <h3>Annual paperwork system</h3>
-    <p>Staff manually tracked certification expirations for 90+ vendors on a Google Sheet &mdash; tedious, error-prone, and a poor use of their time.</p>
+    <h2>Research Methods</h2>
+    <ul>
+      <li><strong>Observational visits:</strong> Multiple visits at different times of day and week to observe traffic patterns, crowding, wayfinding issues, and vendor-customer interactions</li>
+      <li><strong>Customer interviews:</strong> Conversations with shoppers about what brings them to the market, what frustrates them, and what they wish existed</li>
+      <li><strong>Vendor interviews:</strong> Understanding vendor priorities, pain points in setup and breakdown, and what would help them serve customers better</li>
+    </ul>
 
-    <h2>Data collection</h2>
-    <p>We gathered information from the market manager, employees, vendors, and customers; researched COVID restrictions; and consulted Berkeley IEOR faculty. For layout, we timed lapses of foot traffic, recorded line lengths per stall, and measured service times. For paperwork, we interviewed the operations team and diagrammed their existing Google Sheets workflow.</p>
+    <h2>Key Findings</h2>
+    <ul>
+      <li>First-time visitors struggled with navigation and didn&rsquo;t know what vendors were available before arriving</li>
+      <li>Regular shoppers had strong loyalty to specific vendors but wanted better ways to know in advance if a vendor was present on a given day</li>
+      <li>Vendors wanted more tools to communicate with customers directly, especially for pre-orders and seasonal availability</li>
+      <li>The market&rsquo;s online presence was minimal and inconsistent with the actual experience</li>
+    </ul>
 
-    <h2>Layout findings &amp; recommendations</h2>
-    <div class="steps">
-      <div class="step"><span class="step-n">Isolate busy vendors</span><p>One vendor's line kept overflowing into the main path. Moving that stall to a park-adjacent spot let its line overflow into the park instead &mdash; overall crowding visibly dropped.</p></div>
-      <div class="step"><span class="step-n">Fill dead zones</span><p>The area near the information booth was underused relative to its space &mdash; a good spot for an additional vendor.</p></div>
-      <div class="step"><span class="step-n">Group by type</span><p>General-produce stalls draw the longest lines; specialty stalls rarely do. Clustering the busy general stalls park-side lets their lines overflow into the park, while quieter stalls cluster on the non-park side.</p></div>
-      <div class="step"><span class="step-n">Create a two-way street</span><p>The central path got congested with crossing foot traffic. Marking it as a two-way street with cones or chalk would smooth navigation and reduce bumping.</p></div>
-    </div>
+    <h2>Recommendations</h2>
+    <ul>
+      <li>A lightweight digital presence (website or social) that lists which vendors are present each week, updated by vendors themselves</li>
+      <li>Improved on-site wayfinding through a simple map at market entrances</li>
+      <li>A pre-order or reservation system for popular or seasonal items</li>
+      <li>Consistent visual identity that carries through signage, digital channels, and vendor materials</li>
+    </ul>
 
-    <h2>Paperwork: workflow recommendations</h2>
-    <p><a href="https://www.airtable.com/">Airtable</a> gave the best balance of automation and ease of use, and we mirrored their existing Google Sheets structure to ease the transition.</p>
-    <figure><img src="https://static.wixstatic.com/media/298a1c_ea96a6652a2a4f41af74706b89043cbb~mv2.png/v1/fill/w_600,h_343,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screen%20Shot%202022-05-17%20at%207_01_44%20PM.png" alt="Airtable vendor table"><figcaption>Vendor table with pre-set filtered views (e.g. Tuesday Vendors, Ag Vendors)</figcaption></figure>
-
-    <div class="steps">
-      <div class="step"><span class="step-n">01 &middot; Forms</span><p>Problem: collecting annual documentation meant back-and-forth emails and manual spreadsheet updates. Solution: an Airtable "Forms" view lets vendors submit answers and attachments that populate the database automatically.</p></div>
-      <div class="step"><span class="step-n">02 &middot; Expiration emails</span><p>Problem: staff manually checked a color-coded column and emailed each vendor with expired certifications. Solution: automated email triggers whenever a certification's expiration date passes.</p></div>
-      <div class="step"><span class="step-n">03 &middot; Infraction emails</span><p>Problem: every infraction meant a manual email and a manual sheet update. Solution: templated infraction emails auto-send and auto-populate vendor info from linked tables.</p></div>
-    </div>
-
-    <h2>Challenges &amp; learnings</h2>
-    <p class="pullquote">Working with non-technical clients meant balancing years of coursework with practicality &mdash; too much technical detail would have turned our solutions into a burden.</p>
-    <p>Our first rounds of data were accurate but the wrong kind &mdash; variable customer service times made our queuing model yield infinite lines. We caught it early enough to pivot toward line lengths and time-lapse footage instead, and still delivered useful recommendations.</p>
-
-    <p style="margin-top:2em;"><a class="tag" href="../projects/">&larr; Back to Passion Projects</a></p>
+    <h2>Reflection</h2>
+    <p>This project taught me that even &ldquo;simple&rdquo; service environments have deeply layered stakeholder dynamics. The right solution for customers isn&rsquo;t always the right solution for vendors, and any recommendation needs to work within the operational reality of a volunteer-run market organization. Design for public spaces requires the same rigor as product design &mdash; and more patience.</p>
   </section>
 </div>
-
 </main>
 <footer class="site">&copy; 2026 Claire Liu</footer>
 </body>
