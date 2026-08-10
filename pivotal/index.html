@@ -27,36 +27,37 @@
   <section style="padding-top:56px;">
     <span class="eyebrow">Work &middot; Summer 2019</span>
     <h1>Pivotal AppsManager Integrations</h1>
-    <p class="lede">After my 2nd year of undergrad at Berkeley, I was a product manager intern at Pivotal Software, working on the AppsManager team within Cloud R&amp;D. AppsManager is the developer-facing UI for Pivotal Application Service (PAS) &mdash; it enables enterprise app teams to discover, connect, and apply the full functionality of PAS.</p>
+    <p class="lede">After my 2nd year of undergrad at Berkeley in the summer of 2019, I was a product manager intern at Pivotal Software. I worked on the AppsManager team within Cloud R&amp;D. AppsManager is the developer-facing UI for Pivotal Application Service (PAS) &mdash; it enables enterprise app teams to discover, connect, and apply the full functionality of PAS.</p>
     <p>I focused on identifying and tracking developer-facing features of PAS and adjacent teams, and enabling their integration into AppsManager within one release.</p>
   </section>
   <section style="margin-top:2rem;">
-    <h2>Key Skills Developed</h2>
-    <ul>
-      <li><strong>Asking the right questions at the right time.</strong> Meeting with PMs of other teams and conducting user interviews required efficiently gathering the most relevant information possible.</li>
-      <li><strong>Prioritization.</strong> Balancing impact, readiness, dependencies, alignment with vision, time to build, and feasibility on a case-by-case basis.</li>
-    </ul>
+    <h2>Challenges</h2>
+    <h3>Understanding</h3>
+    <p>Not only did I need to understand my product (AppsManager) fully, but I also needed to gain a high-level understanding of what other teams do &mdash; the scope of their product and how it interacts with AppsManager. That way, I could discover integration points and align our roadmaps.</p>
+    <h3>Asking the Right Questions at the Right Time</h3>
+    <p>When meeting with the PMs of other teams or conducting user interviews, I needed to efficiently use my time and theirs to gather the most relevant information possible.</p>
+    <h3>Prioritizing</h3>
+    <p>There are a multitude of factors that go into prioritization &mdash; the feature&rsquo;s impact, readiness, dependencies, alignment with vision, time to build, and feasibility. I learned to balance and prioritize features on a case-by-case basis.</p>
 
     <h2>Process</h2>
-    <h3>1. Compile a list of teams to connect with</h3>
-    <p>Working with the PM of AppsManager and researching internally, we created a list of PAS and adjacent teams with potential integration points. We reviewed roadmaps and charters to identify near-term collaboration opportunities.</p>
-    <h3>2. Set up meetings with relevant product managers</h3>
-    <p>After reviewing roadmaps, we narrowed down which teams needed deeper investigation, prepared specific questions, and scheduled follow-ups as needed.</p>
-    <h3>3. Compile features from all teams</h3>
+    <h3>1. Compile a List of Teams to Connect With</h3>
+    <p>Working with the PM of AppsManager and researching internally, we created a list of PAS and adjacent teams with potential integration points. We then tried to find their roadmaps or charters to see if collaboration lay in the near future.</p>
+    <h3>2. Set Up Meetings with Relevant Product Managers</h3>
+    <p>After reviewing roadmaps of different teams, we narrowed down which teams needed more investigation, prepared specific questions, and scheduled follow-ups as needed.</p>
+    <h3>3. Compile Features from All Teams</h3>
     <p>We created a comprehensive list of potential integration points confirmed with each team, along with additional data: number of customers impacted, dependencies, timeline, customer validation, build time, and priority on the other team&rsquo;s side.</p>
-    <h3>4. Breaking down priorities</h3>
-    <p>We used two 2x2 frameworks: impact vs. readiness, then value vs. cost. Value was determined by customer base and impact. Cost was assessed by readiness (GA, alpha, or beta status) and engineer t-shirt sizing (S, M, L effort). This produced a ranked feature list to start working from.</p>
-    <h3>5. Feature development workflow</h3>
+    <h3>4. Breaking Down Priorities</h3>
+    <p>We created two 2&times;2 frameworks: impact vs. readiness, then value vs. cost. Value was determined by customer base and impact. Cost was assessed by readiness (GA, alpha, or beta status) and engineer t-shirt sizing (S, M, L effort). This produced a ranked feature list to start working from.</p>
+    <h3>5. Feature Development Workflow</h3>
     <ul>
       <li><strong>Scoping:</strong> Confirm understanding across both teams, agree on timeline and feasibility</li>
-      <li><strong>Design studio:</strong> Whiteboarding alone or with both teams</li>
-      <li><strong>Initial design:</strong> Choose the simplest, most functional workflow; mock MVP in Figma with prototype</li>
-      <li><strong>User testing:</strong> Create interview script, define goals and desired outcomes, synthesize feedback</li>
+      <li><strong>Design studio:</strong> Whiteboarding alone or with both teams; purposefully choose the simplest, most functional workflow; mock MVP in Figma with prototype</li>
+      <li><strong>User testing:</strong> Create an interview script, define goals and desired outcomes, synthesize feedback</li>
       <li><strong>Stories:</strong> Work with anchor on technicalities, create and point stories, prioritize in backlog</li>
     </ul>
 
     <h2>Spring Cloud Services Integration</h2>
-    <p><strong>Goal:</strong> Make Pivotal Cloud Foundry (PCF) more uniform &mdash; the go-to platform for developers to have easy access to everything they need in one place. Three new feature integrations:</p>
+    <p><strong>Goal:</strong> Make Pivotal Cloud Foundry (PCF) more uniform &mdash; the go-to platform for developers to have easy access to everything they need in one place. Spring and PCF are separate entities within Pivotal; we worked on bridging them together in AppsManager through 3 new feature integrations:</p>
     <ol>
       <li>Config server mirror sync</li>
       <li>Managing secrets through the config server</li>
@@ -64,18 +65,26 @@
     </ol>
 
     <h3>Config Server Mirror Sync</h3>
-    <p>Enables users to synchronize their config server with the mirror service for their git repo.</p>
+    <p>Enables the user to synchronize their config server with the mirror service for their git repo.</p>
     <ul>
       <li>One button to send request &mdash; simple, straightforward experience</li>
       <li>Distinct &ldquo;Config&rdquo; tab enables discoverability</li>
     </ul>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0;">
+      <img src="../Site Files/SCS config tab.png" alt="SCS config tab" style="width:100%;border-radius:4px;">
+      <img src="../Site Files/SCS config tab-1.png" alt="SCS config tab detail" style="width:100%;border-radius:4px;">
+    </div>
 
     <h3>Managing Secrets</h3>
-    <p>Allows users to manage secrets on applications bound to the spring cloud services config server.</p>
+    <p>Allows users to manage the secrets on applications bound to the spring cloud services config server.</p>
     <ul>
       <li>Table display with row removal; flyout to add relevant info</li>
       <li>See all information at one glance; perform all actions from the same page</li>
     </ul>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0;">
+      <img src="../Site Files/SCS secrets tab.png" alt="SCS secrets tab" style="width:100%;border-radius:4px;">
+      <img src="../Site Files/SCS add secret flyout.png" alt="SCS add secret flyout" style="width:100%;border-radius:4px;">
+    </div>
 
     <h3>Circuit Breaker Visualization</h3>
     <p>Users can view the open and closed circuits pertaining to their application.</p>
@@ -83,10 +92,15 @@
       <li>Separate tab in application page for circuit breakers</li>
       <li>Warning sign within overview page when something is broken</li>
     </ul>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin:1.5rem 0;">
+      <img src="../Site Files/Circuit Breaker Overview.png" alt="Circuit breaker overview" style="width:100%;border-radius:4px;">
+      <img src="../Site Files/Circuit Breaker Dashboard.png" alt="Circuit breaker dashboard" style="width:100%;border-radius:4px;">
+      <img src="../Site Files/Circuit Breaker Tab.png" alt="Circuit breaker tab" style="width:100%;border-radius:4px;">
+    </div>
 
     <h2>User Research</h2>
     <p>We interviewed people familiar with Spring Cloud Services: a technical writer, an anchor from the SCS team, and a solutions architect. I wrote an introduction to the integration plus screening questions, then for each demo documented: 3 goals/outcomes, the function of the feature, context, the task, potential questions, and closing questions.</p>
-    <h3>Key insights from interviews</h3>
+    <h3>Key Insights from Interviews</h3>
     <ul>
       <li>Force users to talk out their thoughts; make every question open-ended; be a neutral, active listener</li>
       <li>Overloaded terms confused users &mdash; &ldquo;config,&rdquo; &ldquo;configuration,&rdquo; &ldquo;update,&rdquo; and &ldquo;sync&rdquo; needed clearer distinction</li>
@@ -98,6 +112,33 @@
       <li>Users wanted more information about open circuits and clearer status indicators</li>
       <li>AppsManager enables an easier workflow to get to circuit breakers than before</li>
     </ul>
+
+    <h2>Redesigns</h2>
+    <h3>Config Server Sync Mirrors</h3>
+    <ul>
+      <li>We reworded the task in our interview script and provided a robust description of the action within the config tab</li>
+      <li>We turned the flash message into an info flash, because the user would not be able to find the status of their sync within AppsManager (that information is unavailable in the Config Server endpoint)</li>
+    </ul>
+    <h3>Managing Secrets</h3>
+    <ul>
+      <li>Decided there was no harm in leaving the application page workflow available for testing</li>
+      <li>Research showed that most users don&rsquo;t have more than 10 secrets on their config server, so bulk remove is unnecessary and out of scope for MVP</li>
+      <li>Added info in the flash message so the user can complete adding a secret right away, since changes only take effect after the app is restarted</li>
+    </ul>
+    <h3>Circuit Breaker Visualization</h3>
+    <ul>
+      <li>Created an expanded visualization that could hold more info &mdash; tested hover vs. click vs. changing all visualizations</li>
+      <li>Determined relevant information developers need in each circuit state (open vs. closed)</li>
+      <li>Changing the title to &ldquo;open circuit breakers&rdquo; and indicating how many there are for clearer warning of open circuits</li>
+    </ul>
+
+    <h2>Project Learnings</h2>
+    <h3>Keep Questioning</h3>
+    <p>When interviewing a user, prioritizing, or designing, it&rsquo;s important to keep asking why. You need to find the core reasoning for people&rsquo;s actions and motivations in order to solve the real problem.</p>
+    <h3>Include Diverse Skillsets</h3>
+    <p>Remember to communicate with engineers, product managers, customers, and other teams throughout the process. That way the product maintains feasibility, business value, and stakeholder value.</p>
+    <h3>Maintain High-Level Understanding</h3>
+    <p>Instead of getting caught up in the technicalities and the details, focus on finding problems to solve and aligning your product with your vision and overall business objectives.</p>
   </section>
 </div>
 </main>

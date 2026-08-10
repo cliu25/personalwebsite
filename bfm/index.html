@@ -27,40 +27,55 @@
   <section style="padding-top:56px;">
     <span class="eyebrow">Passion Project &middot; Spring 2021</span>
     <h1>Berkeley Farmers&rsquo; Market</h1>
-    <p class="lede">In Spring 2021, my team sought to apply the skills we&rsquo;d learned over four years in our Industrial Engineering and Operations Research program to a real-world service design challenge at the Downtown Berkeley Farmers&rsquo; Market.</p>
+    <p class="lede">In Spring 2021, my team sought to utilize the skills we&rsquo;ve learned over the last four years in our Industrial Engineering studies to support an organization&rsquo;s operations. We kept it local &mdash; and lent our support to the Berkeley Farmers&rsquo; Market, part of the Ecology Center.</p>
   </section>
   <section style="margin-top:2rem;">
-    <h2>Context</h2>
-    <p>The Downtown Berkeley Farmers&rsquo; Market is a popular outdoor market for Berkeley residents and neighbors. Like many public markets, it faces challenges balancing vendor needs, customer experience, and operational constraints &mdash; especially navigating recovery from COVID-19 closures and changes to foot traffic and vendor participation.</p>
+    <h2>Background</h2>
+    <p>The Downtown Berkeley Farmers&rsquo; Market is a popular outdoor market for Berkeley residents and neighboring residents to purchase fresh produce and local foods. However, due to the pandemic and limited staffing, the farmers&rsquo; market faces several new and longstanding challenges. The staff rearranged the market layout to adhere to government regulations, but the new stall placement created market congestion and forced some vendors to a separate street. Behind the scenes, staff members manually updated each vendor&rsquo;s certifications and qualifications, taking up time the staff members could better use for more pressing market responsibilities. Our team analyzed the lines and flow of people through the market to help better design the market layout and streamline the annual paperwork system under a new database tool.</p>
 
-    <h2>Our Approach</h2>
-    <p>We used a combination of observational research, customer interviews, and vendor interviews to map the current experience from multiple perspectives. Rather than starting from solutions, we spent time understanding the distinct needs of different user groups: regular shoppers, first-time visitors, local vendors, and market staff.</p>
+    <h2>Problem Statements</h2>
+    <h3>Changing the Layout of the Farmers&rsquo; Market</h3>
+    <p>The Berkeley Farmers&rsquo; Market must adhere to social distancing guidelines, which has changed the traffic flow of customers through the market and the overall stall placement. The staff expressed interest in having a fresh set of eyes on the market to ensure the setup is run in the most effective way for both vendors and customers. Outside of COVID, the farmers&rsquo; market would like to optimize space in order to welcome more vendors.</p>
+    <h3>Annual Paperwork System</h3>
+    <p>Each year, vendors and insurance companies send certifications (organic, egg seller, bottling, etc.) to the farmers&rsquo; market throughout the year. The staff manually adds expiration dates for several certifications for over 90 vendors on a Google Sheet. This task becomes very tedious fast, and we want to make the data collection process more streamlined and easier for them. We looked at alternatives to Google Sheets, such as Airtable, or changing the system to include a form to auto-populate cells.</p>
 
-    <h2>Research Methods</h2>
+    <h2>Data Collection</h2>
+    <h3>Market Layout</h3>
     <ul>
-      <li><strong>Observational visits:</strong> Multiple visits at different times of day and week to observe traffic patterns, crowding, wayfinding issues, and vendor-customer interactions</li>
-      <li><strong>Customer interviews:</strong> Conversations with shoppers about what brings them to the market, what frustrates them, and what they wish existed</li>
-      <li><strong>Vendor interviews:</strong> Understanding vendor priorities, pain points in setup and breakdown, and what would help them serve customers better</li>
+      <li>Time-lapse videos of people moving around the market to find congestion points</li>
+      <li>Recording line lengths for every stall</li>
+      <li>Timing service times for each customer, finding the max and min service times</li>
+      <li>Rate customers enter/leave the market; # of customers that pass through every hour</li>
+    </ul>
+    <h3>Annual Paperwork System</h3>
+    <ul>
+      <li>Interviewing the operations team to understand the current workflow in Google Sheets</li>
+      <li>Diagramming the workflow and downloading existing paperwork data</li>
     </ul>
 
-    <h2>Key Findings</h2>
+    <h2>Market Layout: Findings &amp; Recommendations</h2>
+    <h3>Isolate Busy Vendors</h3>
+    <p>One vendor&rsquo;s line grew too long and overflowed outside of the market, causing customers to confuse the vendor line for the entry line. The operations team moved that vendor to the street side adjacent to the park, so the line could overflow into the park instead. Our observations before and after this transition showed that overall crowding decreased and flow improved.</p>
+    <h3>Place More Vendors in &ldquo;Dead Zones&rdquo;</h3>
+    <p>The area around the information booth has significant dead space. The vendors in this area did not get busy enough to justify the size of their line space allocation. Another vendor could likely be added into this area.</p>
+    <h3>General vs. Specialized Vendors</h3>
+    <p>The longest lines are for farms that sell a wide variety of produce. We recommend that busier general stalls be placed on the park side of the streets so their lines can overflow into the park. Less busy specialized stalls should be placed on the non-park sides as they don&rsquo;t need large line allocation space.</p>
+    <h3>Create a Two-Way Street</h3>
+    <p>The central path often becomes congested with lines and people walking in opposite directions. The farmers&rsquo; market could consider creating a 2-way street with cones or chalk so people move through the market consistently, reducing congestion and improving navigation.</p>
+
+    <h2>Annual Paperwork System: Airtable Workflow</h2>
+    <p>Airtable ended up being the best balance of a more organized and automated database with ease of use. In order to make the transition from Google Sheets to Airtable easier, we tried to make the workflow and tables similar to their current workflow.</p>
     <ul>
-      <li>First-time visitors struggled with navigation and didn&rsquo;t know what vendors were available before arriving</li>
-      <li>Regular shoppers had strong loyalty to specific vendors but wanted better ways to know in advance if a vendor was present on a given day</li>
-      <li>Vendors wanted more tools to communicate with customers directly, especially for pre-orders and seasonal availability</li>
-      <li>The market&rsquo;s online presence was minimal and inconsistent with the actual experience</li>
+      <li><strong>Problem:</strong> Employees had to send multiple back-and-forth emails and then manually update the spreadsheet with vendor data and attachments.<br><strong>Solution:</strong> We set up the &ldquo;Forms&rdquo; view on Airtable allowing BFM to send out forms that vendors could fill out. Recorded answers, including attachments, automatically populate the Airtable database.</li>
+      <li><strong>Problem:</strong> The marketing manager manually checked a color-coded Google Sheet for expired certifications, then emailed each vendor individually.<br><strong>Solution:</strong> We implemented an email automation tool that sends an email automatically to a vendor whenever the current date surpasses the expiration date, auto-filling the vendor&rsquo;s email, subject line, and body.</li>
+      <li><strong>Problem:</strong> Whenever a vendor received an infraction, a manager had to email the vendor and update the Google Sheet manually &mdash; very time-consuming across hundreds of vendors.<br><strong>Solution:</strong> We set up email automation with infraction templates. When an infraction is entered into the table, an email is automatically sent to that vendor with the vendor email auto-populated.</li>
     </ul>
 
-    <h2>Recommendations</h2>
-    <ul>
-      <li>A lightweight digital presence (website or social) that lists which vendors are present each week, updated by vendors themselves</li>
-      <li>Improved on-site wayfinding through a simple map at market entrances</li>
-      <li>A pre-order or reservation system for popular or seasonal items</li>
-      <li>Consistent visual identity that carries through signage, digital channels, and vendor materials</li>
-    </ul>
-
-    <h2>Reflection</h2>
-    <p>This project taught me that even &ldquo;simple&rdquo; service environments have deeply layered stakeholder dynamics. The right solution for customers isn&rsquo;t always the right solution for vendors, and any recommendation needs to work within the operational reality of a volunteer-run market organization. Design for public spaces requires the same rigor as product design &mdash; and more patience.</p>
+    <h2>Challenges &amp; Learnings</h2>
+    <h3>Working with Non-Technical Clients</h3>
+    <p>The Berkeley Farmers&rsquo; Market team is unfamiliar with simulations, modeling, and databases. We needed to balance application of our coursework with practicality so that the market team could understand our results and use our work. Overloading the client with too much technical information would turn our proposed solutions into problems and burdens for them.</p>
+    <h3>Test Data As It&rsquo;s Being Collected</h3>
+    <p>Our first few rounds of data, while collected accurately, ended up being the wrong kind of data, which resulted in uncertain and inaccurate models. The variable service times of customers made the queuing model yield infinite lines. Luckily, we were able to change direction early and focus on line lengths and time lapses to provide recommendations to our clients.</p>
   </section>
 </div>
 </main>

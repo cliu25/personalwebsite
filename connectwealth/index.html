@@ -28,36 +28,53 @@
     <span class="eyebrow">Work &middot; Product &amp; Experience Design</span>
     <h1>JP Morgan Private Bank ConnectWealth</h1>
     <p class="lede">ConnectWealth is an integrated experience tying planning, advice, implementation, and reporting through the creation and management of UMAs (unified managed accounts). It pulls together a mix of existing and new Connect portfolio tools to streamline work and create efficiencies across the entire investment lifecycle.</p>
-    <p>I led design across four workstreams in ConnectWealth, reimagining the experience across four dashboards and maintaining consistent patterns. I worked with 5 product directors, 8 product owners, and 5 software engineers. ConnectWealth 1.0 piloted in Michigan in November 2024, launched nationally in June 2025, and updated with more features in November 2025.</p>
+    <p>I led design across four workstreams in ConnectWealth, reimagining the experience across four dashboards and maintaining consistent patterns. I worked with 5 product directors, 8 product owners, and 5 software engineers. ConnectWealth 1.0 piloted in Michigan in November 2024, launched nationally in June 2025, and updated with more features in November 2025. Over 124,000 accounts were created in the first weekend, along with $424B AUM converted.</p>
     <div class="callout" style="background:#f0f4ff;border-left:3px solid #0043a4;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:0 4px 4px 0;">
       <p style="margin:0;font-size:.9rem;color:#0043a4;"><strong>Password protected.</strong> This case study contains confidential JP Morgan work. Contact me for access.</p>
     </div>
   </section>
   <section style="margin-top:2rem;">
     <h2>The Problem</h2>
-    <p>Advisors utilized several applications to manage and create new client accounts. There was no book-level visibility, requiring advisors to piece together information from several apps and emails. Dashboards were redundant of existing ones. Maintenance and opportunities differences were unclear. Each advisor had their own mental model for how to categorize accounts.</p>
+    <ul>
+      <li>Advisors utilized several applications to manage and create new client accounts</li>
+      <li>No book-level visibility &mdash; advisors had to piece together information from several apps and emails</li>
+      <li>The original dashboard was redundant of existing dashboards</li>
+      <li>Maintenance and opportunity differences were unclear</li>
+      <li>Each advisor had their own mental model for how to categorize accounts</li>
+    </ul>
 
     <h2>My Role</h2>
     <p>Leading design across 4 workstreams, I was in a unique position to bridge the gaps between workstreams and ensure ConnectWealth remained one cohesive platform. Across the accounts, risk and monitoring, proposals, and models dashboards, I ensured the alerts, insights, and flyout patterns remained consistent throughout and communicated the strategy across teams.</p>
 
-    <h2>Workstream 1 &mdash; Analytics Dashboard</h2>
+    <h2>Workstream 1 &mdash; Accounts Dashboard</h2>
     <p><strong>How might we make the dashboard customizable, alerts-focused, and able to provide new value to advisors?</strong></p>
-    <p>Research questions: What are the day-to-day tasks advisors struggle with? What information and data is available to leverage? What information, filtering, and insights are most valuable?</p>
-    <h3>Key Findings</h3>
+    <h3>Key Research Questions</h3>
+    <ul>
+      <li>What are the day-to-day tasks advisors struggle with?</li>
+      <li>What information and data is available to leverage?</li>
+      <li>What information, filtering, and insights are most valuable to an advisor?</li>
+    </ul>
+    <h3>Research Insights</h3>
     <ul>
       <li>Advisors responded positively to having &ldquo;a lot of information altogether on one screen&rdquo;</li>
-      <li>Most participants said brokerage and deposits tabs could help identify &ldquo;underperforming assets&rdquo;</li>
+      <li>Most participants said the brokerage and deposits tabs could help them identify &ldquo;underperforming assets&rdquo;</li>
       <li>Participants wanted more information relevant to each tab, resources, and performance reports</li>
-      <li>Participants wanted to search accounts by CUSIP/ticker</li>
-      <li>Links in alerts expected to take them to the tool to resolve the issue</li>
+      <li>Participants wanted to be able to search accounts by CUSIP/ticker</li>
+      <li>Links in alerts were expected to take them to the tool to resolve the issue</li>
     </ul>
     <h3>Design Principles</h3>
     <ul>
-      <li>An advisor can &ldquo;slice and dice&rdquo; their book to easily find information &mdash; filtering via segmented controls, alerts, and the grid, or searching</li>
+      <li>An advisor can &ldquo;slice and dice&rdquo; their book to easily find information &mdash; filtering via segmented controls, by alerts, and the grid, or searching</li>
       <li>Bringing together functionality from other applications in one place</li>
       <li>Account-level summaries in flyouts; customized advice and analytics</li>
       <li>Alerts across the book, actionable, for all account types &mdash; linking to relevant applications to resolve</li>
     </ul>
+    <h3>Use Cases &amp; Delivered Features</h3>
+    <p>Advisors will have either proactive or reactive tasks. <strong>Proactive:</strong> they know what information they need and come to the dashboard to find it (e.g. CDs maturing soon to initiate rollover). <strong>Reactive:</strong> they see an opportunity to take action (e.g. resolving an alert).</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0;">
+      <img src="../Site Files/All accounts.png" alt="All accounts dashboard" style="width:100%;border-radius:4px;">
+      <img src="../Site Files/UMAs.png" alt="UMAs view" style="width:100%;border-radius:4px;">
+    </div>
 
     <h2>Workstream 2 &mdash; Risk &amp; Monitoring (AAR/Breaches)</h2>
     <p><strong>How might we serve up breaches and track annual reviews in SEC/RIA regulations to advisors for UMAs, so that we reduce escalations and client notifications?</strong></p>
@@ -68,6 +85,10 @@
       <li>Breach severity was hard to understand &mdash; more emphasis needed on severe/overdue breaches</li>
       <li>Asset class restriction, Ad-hoc rebalance, and SAA labeling were confusing</li>
     </ul>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0;">
+      <img src="../Site Files/Existing breaches.png" alt="Existing breaches view" style="width:100%;border-radius:4px;">
+      <img src="../Site Files/Managed UMA.png" alt="Managed UMA" style="width:100%;border-radius:4px;">
+    </div>
 
     <h2>Workstream 3 &mdash; Proposals &amp; Mandates</h2>
     <p>As new mandates are submitted in ConnectWealth, advisors need a way to track status and take actions such as linking the mandate to account opening or fixing a funding error.</p>
@@ -77,6 +98,10 @@
       <li>The proposals tab was well-received, but status slide-outs need more specificity</li>
       <li>Advisors want the ability to sort, group, reorder, and filter categories</li>
     </ul>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0;">
+      <img src="../Site Files/Mandates - All.png" alt="Mandates dashboard" style="width:100%;border-radius:4px;">
+      <img src="../Site Files/Proposals and analyses.png" alt="Proposals and analyses" style="width:100%;border-radius:4px;">
+    </div>
 
     <h2>Workstream 4 &mdash; Dashboard Patterns &amp; Consistency</h2>
     <p>Inconsistent patterns across the dashboards in ConnectWealth required a consistent and similar layout throughout the platform. I ensured the alerts, insights, and flyout patterns remained the same throughout all four workstreams.</p>
@@ -84,13 +109,19 @@
     <h2>Process Highlights</h2>
     <h3>Design Workshops</h3>
     <p>When it came to starting new workstreams from scratch, re-orienting product direction, or figuring out the right path forward, design workshops were key. I built credibility with multiple stakeholders, changed the way designers worked with product teams, and shared workshop facilitation skills with teammates.</p>
+    <h3>Measuring Success</h3>
+    <ul>
+      <li><strong>Engagement:</strong> Click rates on alerts, insights, and opportunities; open rates on notifications</li>
+      <li><strong>Efficiency:</strong> Actions completed and number of connections to other parts of the platform; timely notifications</li>
+      <li><strong>Satisfaction:</strong> Rate of satisfaction with notifications, contextual information, and insights</li>
+    </ul>
     <h3>Agile Development &amp; Tech Handoff</h3>
     <p>Working with several teams at once, I set up technology QA sessions and monthly triad calls to discuss new designs coming down the pipeline and check on feasibility.</p>
 
     <h2>Outcomes</h2>
     <ul>
-      <li>Piloted in Michigan November 2024, national launch June 2025</li>
-      <li>Accounts created in the first weekend</li>
+      <li>Piloted in Michigan November 2024; national launch June 2025</li>
+      <li><strong>124,000+ accounts</strong> created in the first weekend; <strong>$424B AUM</strong> converted</li>
       <li>Reduced unnecessary clicks significantly; eliminated 10 redundant steps</li>
       <li>&ldquo;Great experience with very few clicks compared to the previous tool. The customization options are extremely easy.&rdquo;</li>
       <li>&ldquo;The new tool works great! I&rsquo;m able to complete mandates in a fraction of the time.&rdquo;</li>
